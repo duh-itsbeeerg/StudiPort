@@ -1,0 +1,507 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c7744);
+  color: #fefefe;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* Main container */
+.container {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 80px 120px;
+  border-radius: 24px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 0 30px rgba(255, 255, 0, 0.15), 0 0 60px rgba(0, 255, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Header text */
+header h1 {
+  font-size: 4rem;
+  margin-bottom: 32px;
+  font-weight: 900;
+  color: #c5ff5d;
+  text-shadow: 1px 1px 4px #000;
+}
+
+.highlight {
+  color: #f6c90e;
+  font-weight: 900;
+  font-size: 1.25em;
+}
+
+header p {
+  font-size: 1.7rem;
+  margin-bottom: 56px;
+  color: #dddddd;
+  line-height: 1.8;
+}
+
+/* Navigation Buttons */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* General button styling */
+.btn {
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.35rem;
+  padding: 20px 56px;
+  border-radius: 36px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button (Yellow) */
+.btn-primary {
+  width: 280px;
+  height: 48px;
+  background: #f6c90e;
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 24px;
+  margin: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(246, 201, 14, 0.4);
+}
+
+.btn-primary:hover {
+  background: #fff700;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Secondary Button (Outline) */
+.btn-secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 48px;
+  background-color: transparent;
+  border: 2px solid #f6c90e;
+  color: #f6c90e;
+  border-radius: 24px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 18px 0;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.btn-secondary:hover {
+  background-color: #f6c90e;
+  color: #000;
+}
+
+/* Button group wrapper */
+.button-group {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Form section */
+.container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container h2 {
+  margin: 0 0 28px;
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #c5ff5d;
+}
+
+/* Labels */
+.container form label {
+  align-self: flex-start;
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+  color: #f0f0f0;
+}
+
+/* Inputs */
+.container form input[type="email"],
+.container form input[type="password"],
+.container form input[type="text"],
+.container form select,
+.container form textarea {
+  width: 260px;
+  height: 38px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 22px;
+  padding: 0 12px;
+  font-size: 1.1rem;
+  background: #1c1c1c;
+  box-shadow: inset 0 0 5px #0f0;
+  color: #fff;
+  text-align: center;
+}
+
+/* Submit Button */
+.container form button.btn {
+  display: block;
+  padding: 20px;
+  font-weight: bold;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Paragraphs */
+.container p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+/* Form group container */
+.form-group {
+  position: relative;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 28px auto;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  text-align: center;
+}
+
+/* Password toggle icon */
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 26%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  height: 22px;
+  z-index: 2;
+  color: #f6c90e;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .container {
+    max-width: 98%;
+    padding: 40px 20px;
+  }
+  header h1 {
+    font-size: 2.5rem;
+  }
+  header p {
+    font-size: 1.15rem;
+  }
+  .btn {
+    font-size: 1.1rem;
+    padding: 14px 24px;
+  }
+}
+
+a {
+  color: white;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #edecec;
+}
+
+a:hover, a:active {
+  color: #b30000;
+}
+
+/* Page-specific containers for login/register/forgot/reset pages */
+.login-container,
+.register-container,
+.forgot-container,
+.reset-container {
+  background: rgba(0,0,0,0.6);
+  padding: 28px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  color: #fff;
+}
+
+.login-container input,
+.register-container input,
+.forgot-container input,
+.reset-container input,
+.login-container select,
+.register-container select,
+.forgot-container select,
+.reset-container select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #121212;
+  color: #fff;
+}
+
+/* Brand name styling */
+.brand-name {
+  color: #f6c90e;
+  font-weight: 900;
+}
+
+/* Index / Landing page styling */
+.index-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1rem;
+  box-sizing: border-box;
+}
+
+.welcome-box {
+  background: linear-gradient(180deg, rgba(10,18,16,0.98), rgba(6,18,16,0.96));
+  color: #fff;
+  padding: 4rem 4.5rem;
+  max-width: 650px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), 0 0 80px rgba(30, 160, 90, 0.08) inset;
+  border: 2px solid rgba(100, 150, 100, 0.4);
+  text-align: center;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.welcome-box h1 {
+  margin: 0 0 0.8rem 0;
+  font-size: 2.4rem;
+  line-height: 1.2;
+  font-weight: 900;
+  color: #fff;
+}
+
+.welcome-box p {
+  margin: 0 0 2rem 0;
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 2.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.btn-primary {
+  background: #ffd028;
+  color: #09120a;
+  box-shadow: 0 10px 30px rgba(255,208,40,0.18);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #ffd028;
+  border: 2px solid rgba(255,208,40,0.95);
+}
+
+.btn-secondary:hover {
+  background: rgba(255,208,40,0.06);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .welcome-box {
+    padding: 2rem;
+    border-radius: 12px;
+  }
+  .button-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Notification Styles */
+#notifWrapper {
+  position: absolute;
+  top: 20px;
+  right: 120px;
+  z-index: 99999; /* FORCE TOP */
+}
+
+#notifBell {
+  cursor: pointer;
+  font-size: 22px;
+}
+
+#notifCount {
+  color: red;
+  font-weight: bold;
+}
+
+#notifBox {
+  display: none;
+  position: absolute;
+  top: 35px;
+  right: 0;
+  width: 320px;
+  background: #111;
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  z-index: 999999; /* HIGHER THAN EVERYTHING */
+}
+
+#notifBox ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#notifBox li {
+  padding: 8px;
+  border-bottom: 1px solid #333;
+  font-size: 14px;
+}
+
+/* New Notification Container Styles */
+/* Notification container */
+.notif-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Bell */
+.notif-bell {
+  font-size: 22px;
+  cursor: pointer;
+  position: relative;
+  color: #ffd84d;
+}
+
+/* Badge */
+.notif-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ff3b3b;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: none;
+}
+
+/* Dropdown panel */
+.notif-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 36px;
+  width: 340px;
+  background: rgba(15, 32, 39, 0.98);
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  z-index: 9999;
+  overflow: hidden;
+}
+
+/* Header */
+.notif-header {
+  padding: 12px 16px;
+  font-weight: bold;
+  color: #c5ff5d;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* List */
+.notif-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+/* Item */
+.notif-list li {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-size: 14px;
+  color: #eee;
+}
+
+/* Status colors */
+.notif-list li.approved {
+  border-left: 4px solid #00ff88;
+}
+
+.notif-list li.rejected {
+  border-left: 4px solid #ff6b6b;
+}
+
+/* Time */
+.notif-time {
+  display: block;
+  font-size: 11px;
+  opacity: 0.6;
+  margin-top: 4px;
+}
